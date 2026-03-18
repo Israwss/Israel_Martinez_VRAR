@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <QCARConfig>
   <Tracking>
+    <ImageTarget name="ho5" size="1.000000 0.807976" />
+    <ImageTarget name="ho4" size="1.000000 1.333333" />
+    <ImageTarget name="ho3" size="1.000000 0.861979" />
+    <ImageTarget name="ho2" size="1.000000 1.333333" />
+    <ImageTarget name="ho1" size="1.000000 1.319293" />
     <ImageTarget name="hollow" size="1.000000 1.000000" />
   </Tracking>
 </QCARConfig>

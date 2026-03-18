@@ -16,7 +16,8 @@ public class ChangeColor : MonoBehaviour
         Color newColor = new Color(Random.value, Random.value, Random.value);
 
         mats[3].color = newColor; // Color1
-        mats[1].color = newColor; 
+        mats[1].color = newColor;
+        mats[2].color = newColor;
 
         _renderer.materials = mats;
     }
